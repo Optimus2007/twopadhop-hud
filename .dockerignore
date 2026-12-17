@@ -1,0 +1,7 @@
+.env
+.git
+.hud
+.venv
+__pycache__
+._*
+results

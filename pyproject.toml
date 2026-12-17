@@ -1,0 +1,9 @@
+[project]
+name = "two-pad-hop-env"
+version = "0.1.0"
+description = "Two Pad Hop, a small rocket mission, as a HUD environment"
+requires-python = ">=3.12,<3.13"
+dependencies = ["hud==0.6.25", "fastmcp==4.2.10", "numpy==2.5.5", "uvicorn==0.58.0", "httpx==0.29.0"]
+
+[tool.uv]
+package = false
