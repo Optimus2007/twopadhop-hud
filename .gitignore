@@ -1,0 +1,17 @@
+.claude/
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+scratch/
+results/raw/
+*.npz
+*.npy
+.DS_Store
+._*
+dist/
+build/
+*.egg-info/
+.env
+.hud/
